@@ -1,0 +1,1 @@
+window.QUESTION_BANKS=Object.fromEntries(Object.entries(BANK).map(([g,items])=>['sinif-'+g,items.map((q,i)=>({id:'sinif-'+g+'-'+(i+1),topic:q[0]+' / '+q[1],difficulty:'Örnek',text:q[2],options:q[3],correctIndex:q[4],rationale:q[5]}))]));

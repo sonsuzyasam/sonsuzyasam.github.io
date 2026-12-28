@@ -1,0 +1,3 @@
+PASS: 40 question structures, correct scoring, daily repeat rejection, best 20, threshold, coupon spend, insufficient balance, unknown/negative amount, monthly cap, zero budget, streak, rollover, subject filter.
+PASS DOM: original dashboard, grade selection, 10 correct, 120 points, daily exhausted, practice with 10 wrong no award, coupon claim, admin approve, partial use 10+15, overspend blocked, no network.
+PASS: JS syntax. Live backend disabled, no external endpoint called by DOM tests. Browser localhost connection refused; no visual test.

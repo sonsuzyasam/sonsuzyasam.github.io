@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#4e36a7">
+    <title>HayyHayy - Admin Onay Paneli</title>
+    <link rel="stylesheet" href="style.css?v=20261228-play">
+</head>
+<body>
+<div class="demo-notice"><span class="demo-dot"></span> DENEME MODU <span class="demo-extra">· Gerçek kayıt, para veya ödül yok</span></div>
+    <div class="app-container">
+        <div class="top-strip">
+            <a href="./index.html">← Yarışma ekranına dön</a>
+            <span>Yalnızca örnek veriler · gerçek yönetim kapalı</span>
+        </div>
+
+        <header class="header">
+            <div class="header-content">
+                <h1>🛠️ HayyHayy</h1>
+                <p>Admin Onay Paneli</p>
+            </div>
+            <div class="user-section">
+                <span id="userName">Admin Girişi</span>
+                <button id="loginBtn" class="btn-login">Giriş</button>
+            </div>
+        </header>
+
+        <main class="content">
+            <section class="page active">
+                <div class="card admin-summary">
+                    <div>
+                        <h2>Ödül Talepleri</h2>
+                        <p>Bu sayfa ana kullanıcı arayüzünde görünmez. Bu örnek yönetim ekranı canlı öğrenci veya ödül verisine bağlanmaz.</p>
+                    </div>
+                    <button id="refreshAdminQueueBtn" class="btn-secondary" type="button">Listeyi Yenile</button>
+                </div>
+
+                <div class="card admin-queue-card">
+                    <div id="adminAccessMessage" style="margin-bottom: 1rem; color: #7f8c8d;">Giriş yaptıktan sonra admin talepleri burada listelenecek.</div>
+                    <div id="adminQueueList" class="admin-queue-list">
+                        <p>Bekleyen veya işlenmiş talep bulunamadı.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('loginModal')">&times;</span>
+            <h2 id="authTitle">Giriş Yap</h2>
+            <p id="authHint">Örnek yönetici girişi; gerçek yetki yok.</p>
+            <button type="button" class="btn-primary" onclick="authManager.demoLogin()">Örnek yönetici olarak gir</button>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="demo-core.js"></script>
+    <script src="question-banks.js"></script>
+    <script src="demo-adapter.js"></script>
+    <script src="rewards.js?v=20260324a"></script>
+    <script src="admin.js?v=20260324a"></script>
+</body>
+</html>
