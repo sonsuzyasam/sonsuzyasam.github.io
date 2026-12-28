@@ -3,11 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#4e36a7">
     <title>HayyHayy Bilgi Ligi</title>
-    <link rel="stylesheet" href="style.css?v=20260325b">
+    <link rel="stylesheet" href="style.css?v=20261228-play">
 </head>
 <body>
-<div style="padding:9px;text-align:center;background:#fff3cd;color:#563d00;font-weight:bold">DENEME KOPYASI · Gerçek öğrenci kaydı, para veya ödül yok.</div>
+<div class="demo-notice"><span class="demo-dot"></span> DENEME MODU <span class="demo-extra">· Gerçek kayıt, para veya ödül yok</span></div>
     <div class="app-container">
         <div class="top-strip">
             <a href="./index.html" target="_blank" rel="noopener noreferrer">HayyHayy Bilgi Ligi</a>
@@ -39,20 +41,58 @@
             <!-- Dashboard Page -->
             <section id="dashboard" class="page active">
                 <div class="intro-banner card arkeoloji-hero">
-                    <div>
-                        <p class="eyebrow">HayyHayy Bilgi Ligi</p>
-                        <h2>Her gün öğren, HayyPuan biriktir</h2>
-                        <p class="intro-copy">Her gün 10 soru, doğru cevap başına 10 puan. Yanlışlar turu bitirmez; açıklamaları öğren. Bu pilotta puan ve kuponlar örnektir.</p>
-                    </div>
+                  <div class="hero-copy">
+                    <p class="eyebrow">★ SEFERİHİSAR BİLGİ MACERASI</p>
+                    <h2>Bilgini konuştur,<br><span>yıldızları topla!</span></h2>
+                    <p class="intro-copy">10 soruluk günlük görevini tamamla. Her doğru cevap HayyPuan kazandırsın; yanlış cevaplar da yeni bilgiler öğretsin.</p>
                     <div class="intro-actions">
-                        <a class="btn-outline-link" href="./index.html" target="_blank" rel="noopener noreferrer">Ana Sayfa</a>
-                        <button class="btn-primary" onclick="goToPage('exams')">Sorulari Cevapla</button>
+                        <button class="btn-primary" onclick="goToPage('exams')">Günlük görevi başlat <span aria-hidden="true">→</span></button>
+                        <button class="hero-secondary" onclick="goToPage('exams')">Pratik yap</button>
+                    </div>
+                    <div class="hero-tags"><span>🎯 10 soru</span><span>⚡ 30 sn / soru</span><span>🎓 5–8. sınıf</span></div>
+                  </div>
+                  <div class="hero-art" aria-hidden="true">
+                   <svg viewBox="0 0 360 300" role="img" xmlns="http://www.w3.org/2000/svg">
+                    <defs><linearGradient id="hhplanet" x2="1" y2="1"><stop stop-color="#a8f2c5"/><stop offset="1" stop-color="#3dcab8"/></linearGradient><linearGradient id="hhstar" x2=".7" y2="1"><stop stop-color="#fff3a6"/><stop offset="1" stop-color="#ffb13c"/></linearGradient></defs>
+                    <ellipse cx="190" cy="263" rx="106" ry="17" fill="#351c88" opacity=".27"/>
+                    <circle cx="192" cy="151" r="115" fill="#7352cb" opacity=".55"/>
+                    <circle cx="192" cy="151" r="93" fill="none" stroke="#ffffff" stroke-opacity=".2" stroke-dasharray="6 10" stroke-width="2"/>
+                    <path d="M55 94l7-20 8 20 20 8-20 8-8 20-7-20-20-8zM290 47l5-14 6 14 14 6-14 6-6 14-5-14-14-6zM296 225l5-12 5 12 12 5-12 5-5 12-5-12-12-5z" fill="#ffe48b"/>
+                    <g transform="rotate(-10 180 158)">
+                    <path d="M180 62l24 56 60 5-46 40 15 59-53-32-52 32 15-59-46-40 60-5z" fill="url(#hhstar)" stroke="#fff4bc" stroke-width="5" stroke-linejoin="round"/>
+                    <ellipse cx="162" cy="148" rx="6" ry="9" fill="#473455"/><ellipse cx="199" cy="148" rx="6" ry="9" fill="#473455"/>
+                    <path d="M169 164q13 17 27 0" fill="none" stroke="#473455" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="150" cy="164" r="7" fill="#fa8e84"/><circle cx="210" cy="164" r="7" fill="#fa8e84"/>
+                    </g>
+                    <g transform="rotate(-12 80 205)"><rect x="39" y="172" width="81" height="66" rx="17" fill="url(#hhplanet)" stroke="#e5fff7" stroke-width="3"/><text x="79" y="211" font-size="30" font-family="sans-serif" font-weight="bold" text-anchor="middle" fill="#174c5b">10</text><text x="79" y="226" font-size="10" font-family="sans-serif" font-weight="bold" text-anchor="middle" fill="#174c5b">SORU</text></g>
+                    <g transform="rotate(12 284 124)"><rect x="249" y="88" width="70" height="72" rx="17" fill="#ff826f" stroke="#ffe3df" stroke-width="3"/><text x="284" y="132" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" fill="#fff">?</text></g>
+                    <circle cx="98" cy="52" r="5" fill="#94e8bd"/><circle cx="324" cy="180" r="6" fill="#f8abda"/><circle cx="48" cy="146" r="4" fill="#ffffff"/>
+                   </svg>
+                  </div>
+                </div>
+                <div class="pilot-note"><span aria-hidden="true">🧪</span><div><strong>Önce keşfet, sonra birlikte büyütelim.</strong><p>Bu Seferihisar denemesinde 40 örnek soru var. Kayıt ve kuponlar sadece bu tarayıcıda, gerçek ödül yok.</p></div></div>
+
+                <div class="dashboard-grid game-stats">
+                    <div class="card">
+                        <div class="stat-icon purple">★</div><h2>HayyPuan bakiyem</h2>
+                        <div class="big-number" id="monthPoints">0</div>
+                        <p class="subtitle">Devreden örnek HayyPuan bakiyesi</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="stat-icon mint">🎁</div><h2>Örnek kupon değeri</h2>
+                        <div class="big-number" id="rewardValue" style="color: #27ae60;">₺0.00</div>
+                        <p class="subtitle">1.000 HayyPuan = 25 TL (örnek)</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="stat-icon orange">⚡</div><h2>Günlük görev hakkı</h2>
+                        <div class="big-number" id="dailyQuotaRemaining">1</div>
+                        <p class="subtitle">Günde bir ödüllü tur</p>
                     </div>
                 </div>
 
-                <div class="card" style="margin-bottom:1rem"><h3>Seferihisar pilotu</h3><p>5–8. sınıflar için 40 örnek soru. Bu bir test kopyasıdır; gerçek kayıt ve ödül işlemi yapılmaz.</p></div>
-
-                <div class="dashboard-grid" style="margin-top: 0;">
+                <div class="dashboard-grid rule-grid">
                     <div class="card">
                         <h3>Kurallar</h3>
                         <p>Her oyun 10 sorudur.</p>
@@ -62,29 +102,9 @@
                     </div>
                     <div class="card">
                         <h3>Puan Sıralaması</h3>
-                        <p>Puanlar aylık olarak sıralanır.</p>
-                        <p>Lider tahtası maskeli kimlik ile herkese açıktır.</p>
-                        <p>Üyeler kendi puan/durum panelini dashboard'da görür.</p>
-                    </div>
-                </div>
-
-                <div class="dashboard-grid">
-                    <div class="card">
-                        <h2>Aylık Puanım</h2>
-                        <div class="big-number" id="monthPoints">0</div>
-                        <p class="subtitle">Devreden örnek HayyPuan bakiyesi</p>
-                    </div>
-
-                    <div class="card">
-                        <h2>Ödül Değeri</h2>
-                        <div class="big-number" id="rewardValue" style="color: #27ae60;">₺0.00</div>
-                        <p class="subtitle">1.000 HayyPuan = 25 TL (örnek)</p>
-                    </div>
-
-                    <div class="card">
-                        <h2>Bugün Kalan Hak</h2>
-                        <div class="big-number" id="dailyQuotaRemaining">1</div>
-                        <p class="subtitle">Günde bir ödüllü tur</p>
+                        <p>Örnek aylık puan tablosunu keşfet.</p>
+                        <p>Bu denemede yalnızca kendi yerel örnek kaydın gösterilir.</p>
+                        <p>Gerçek okul ve sınıf sıralamaları henüz açılmadı.</p>
                     </div>
                 </div>
 
@@ -101,7 +121,7 @@
                 <h2>Bilgi Ligi</h2>
                 <p class="section-lead">Sınıfını seç. Günde bir ödüllü örnek tur ve sınırsız pratik.</p>
                 <div class="exams-top-cta">
-                    <button id="examQuickStartBtn" class="btn-primary" type="button">Sorulari Cevapla</button>
+                    <button id="examQuickStartBtn" class="btn-primary" type="button" hidden>Soruları Cevapla</button>
                 </div>
                 <div class="exams-grid" id="examsGrid">
                     <!-- Dinamik olarak doldurulacak -->
@@ -111,7 +131,7 @@
             <!-- Leaderboard Page -->
             <section id="leaderboard" class="page">
                 <h2>Aylık Puan Tablosu</h2>
-                <p class="section-lead">Bu ay puan toplayan kullanıcıların maskelenmiş kimlikleri ve ödül karşılıkları.</p>
+                <p class="section-lead">Yalnızca bu tarayıcıdaki örnek puan kaydı; gerçek öğrenci sıralaması değildir.</p>
                 <table class="leaderboard-table">
                     <thead>
                         <tr>
@@ -155,14 +175,14 @@
 
                     <div class="form-group">
                         <label>Talebin Detaylari</label>
-                        <textarea id="rewardDetails" maxlength="120" rows="4" placeholder="Orn: 25 TL degerinde dijital hediye karti talep ediyorum. Kişisel veri yazmayın." required></textarea>
+                        <textarea id="rewardDetails" maxlength="120" rows="4" readonly required>Örnek HayyHayy kuponu</textarea>
                     </div>
 
-                    <button type="submit" class="btn-primary">Talebi Gonder</button>
+                    <button type="submit" class="btn-primary">Talebi Gönder</button>
                 </form>
 
                 <div id="rewardHistory" class="reward-history">
-                    <h3>Odul Talepleri</h3>
+                    <h3>Ödül Talepleri</h3>
                     <div id="historyList"></div>
                 </div>
             </section>
@@ -185,7 +205,7 @@
                             <input type="checkbox" id="notificationToggle" checked>
                             Bildirimler
                         </label>
-                        <p style="margin-top: 0.8rem; font-size: 0.92rem; color: #5a4230;">Puan tablosu varsayilan olarak maskelenmis kimlikle yayinlanir. Ek bir telefon veya acik profil verisi tutulmaz.</p>
+                        <p style="margin-top: 0.8rem; font-size: 0.92rem; color: #5a4230;">Denemede gerçek hesap, telefon veya açık profil verisi tutulmaz.</p>
                         <p style="margin-top: 0.8rem;"><a href="./kvkk-aydinlatma.html">KVKK Aydinlatma Metni</a> | <a href="./gizlilik-ve-kullanim-kosullari.html">Gizlilik ve Kullanim Kosullari</a></p>
                     </div>
 

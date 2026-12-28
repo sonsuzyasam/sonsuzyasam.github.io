@@ -246,7 +246,10 @@ class App {
             const milestones = (CONFIG.POINTS_SYSTEM.SAFE_MILESTONES || []).map((item) => item.cashLabel).join(' / ');
             const card = document.createElement('div');
             card.className = 'exam-card';
+            const grade=exam.id.split('-').pop();
+            card.dataset.grade=grade;
             card.innerHTML = `
+                <div class="grade-badge" aria-hidden="true">${grade}</div>
                 <h3>${exam.name}</h3>
                 <p class="exam-details">${exam.description}</p>
                 <div class="exam-details">
@@ -254,13 +257,13 @@ class App {
                     <span>📊 ${exam.questions} soru</span>
                 </div>
                 <div class="exam-details">
-                    <span>📈 Zorluk: ${exam.difficulty}</span>
+                    <span>📚 Sınıf düzeyi</span>
                 </div>
                 <div class="exam-details">
                     <span>Her doğru 10 HayyPuan</span>
                 </div>
                 <div class="exam-details">
-                    <span>🎯 Gunluk hak: ${CONFIG.QUIZ_POLICY.DAILY_ATTEMPT_LIMIT}</span>
+                    <span>🎯 Günlük hak: ${CONFIG.QUIZ_POLICY.DAILY_ATTEMPT_LIMIT}</span>
                 </div>
                 <button class="exam-button" onclick="app.startExam('${exam.id}')">Günlük yarışma</button>
                 <button class="btn-secondary" onclick="quiz.practice=true;quiz.startExam('${exam.id}')">Sınırsız pratik</button>
