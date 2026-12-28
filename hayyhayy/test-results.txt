@@ -1,0 +1,6 @@
+PASS: 40 question structures, correct scoring, daily repeat rejection, best 20, threshold, coupon spend, insufficient balance, unknown/negative amount, monthly cap, zero budget, streak, rollover, subject filter.
+JS syntax check PASS.
+Browser UI test NOT RUN: local Chromium binary missing; download returned HTTP 403 and cloud Browser local preview connection refused. Do not claim live UI verified.
+Github read verified: /yarisma/ code available, /hayyhayy/index.html absent. Branch create returned HTTP 403, no live write; browser GitHub signed out.
+
+28 Aralık: Library ZIP SHA-256 eşleşti; node test.cjs yeniden PASS. GitHub ayrı dal oluşturuldu. Arayüz canlı testi bekliyor.
