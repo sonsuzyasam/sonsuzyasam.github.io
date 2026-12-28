@@ -1,120 +1,267 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HayyHayy Bilgi Ligi • Seferihisar</title>
-<meta name="theme-color" content="#123f43"><style>
-:root{--ink:#173b3d;--muted:#527371;--bg:#f7f6ed;--white:#fff;--teal:#087f7a;--mint:#d4f6e7;--orange:#ffae55;--yellow:#fff0af;--red:#b13838;--line:#cfdfd7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,Arial,sans-serif;font-size:16px;line-height:1.45}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:15px;font-weight:750;min-height:44px}button:disabled{cursor:not-allowed;opacity:.52}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d26a00;outline-offset:3px}button.primary{background:var(--teal);color:white;padding:12px 20px}button.secondary{background:var(--mint);color:var(--ink);padding:12px 18px}button.plain{background:transparent;color:var(--teal);padding:9px 12px}a{color:#006b68}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(2rem,4vw,3.15rem);letter-spacing:-.05em;line-height:1.05}h2{letter-spacing:-.035em}small,.muted{color:var(--muted)}header{background:#123f43;color:#fff;padding:14px 0}.shell{max-width:1060px;margin:0 auto;padding:0 18px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:26px;font-weight:900;letter-spacing:-.05em;color:#fff}.brand b{color:#ffce71}.badge{background:var(--yellow);color:var(--ink);font-size:12px;font-weight:800;letter-spacing:.02em;padding:5px 9px;border-radius:99px}.notice{background:#ffedc4;padding:10px 0;font-size:13px;color:#4d4128}.nav{display:flex;gap:7px;overflow:auto;padding:14px 0;white-space:nowrap}.nav button{padding:9px 15px;background:white;color:var(--ink);border:1px solid var(--line)}.nav button.active{background:#123f43;color:#fff;border-color:#123f43}.hero{background:linear-gradient(125deg,#0e5d58,#007d72);color:white;padding:30px;border-radius:24px;display:grid;grid-template-columns:minmax(0,1fr) 180px;align-items:center;gap:20px;box-shadow:0 12px 28px #123f4319}.hero .eyebrow{color:#ffe29f;font-weight:800;font-size:13px;letter-spacing:.16em}.hero p{max-width:580px;color:#e3faf0}.hero .trophy{font-size:100px;text-align:center;transform:rotate(-8deg);filter:drop-shadow(0 12px 10px #123f4355)}.hero button{background:#ffce71;color:#123f43;padding:12px 20px}.section{margin:19px 0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 6px 16px #123f4306;min-width:0}.metric{font-size:31px;font-weight:900;letter-spacing:-.05em}.eyebrow{font-size:12px;text-transform:uppercase;font-weight:850;color:var(--teal);letter-spacing:.09em}.card h3{font-size:18px}.pill{display:inline-flex;align-items:center;gap:5px;background:#e8f5ec;color:var(--ink);border-radius:99px;padding:5px 10px;font-size:13px;font-weight:750}.bar{height:12px;border-radius:99px;background:#e4eee8;overflow:hidden;margin:9px 0}.bar i{display:block;background:#18a88e;height:100%;border-radius:99px;transition:width .2s}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.row.spread{justify-content:space-between}.field{display:grid;gap:6px;margin:14px 0}select,input{border:1px solid var(--line);border-radius:12px;padding:10px 13px;width:100%;background:white;color:var(--ink)}.option{display:block;text-align:left;width:100%;padding:14px;margin:8px 0;background:#f4f8f5;color:var(--ink);border:1px solid #bcd4c8;border-radius:14px}.option.checked{background:#c4f0e1;border-color:var(--teal)}.option.wrong{background:#ffe0db;border-color:#d9716c}.option.correct{background:#d4f6e7;border-color:#15866c}.quizwrap{max-width:740px;margin:0 auto}.feedback{border-left:4px solid var(--teal);background:#edf8ef;padding:14px;margin:15px 0;border-radius:8px}.result{padding:16px;border-radius:12px;background:#e9f6ee;text-align:center}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{padding:12px 10px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:12px}.code{font:700 18px ui-monospace,monospace;letter-spacing:.03em;overflow-wrap:anywhere}.footer{padding:25px 0 36px;text-align:center;color:var(--muted);font-size:13px}.warn{color:#994b1a;font-weight:700}.error{color:var(--red);font-weight:700}.hide{display:none!important}.tag{display:inline-block;padding:6px 10px;border-radius:9px;background:#fff3c4;margin-bottom:10px}.big{font-size:40px}.split{display:grid;grid-template-columns:1fr 1fr;gap:12px}.help{font-size:14px}.empty{padding:16px;background:#f0f5ed;border-radius:12px} @media(max-width:720px){.grid{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr;padding:22px}.hero .trophy{display:none}.split{grid-template-columns:1fr}.card{padding:15px}.nav{margin-right:-18px}.brand{font-size:23px}}@media(max-width:405px){.grid{grid-template-columns:1fr}.shell{padding:0 12px}.top{gap:5px}}
-</style></head><body>
-<header><div class="shell top"><div class="brand">Hayy<b>Hayy</b> <span style="font-size:15px;letter-spacing:0;font-weight:700">Bilgi Ligi</span></div><span class="badge">SEFERİHİSAR • PİLOT</span></div></header>
-<div class="notice"><div class="shell"><strong>DEMO:</strong> Gerçek öğrenci üyesi, para, ödül veya mağaza verisi kullanılmıyor. Bu ekranın verileri sadece bu tarayıcıdaki denemedir.</div></div>
-<div class="shell"><nav class="nav" aria-label="Bölümler" id="nav"></nav><main id="app" aria-live="polite"></main><footer class="footer">HayyHayy Bilgi Ligi • Sen derslerine çalış, hediyen bizden!<br>Seferihisar'da ücretsiz ve alışveriş koşulu olmayan eğitim pilotu.</footer></div>
-<script id="logic">
-const RULES={monthlyReward:2000,rankReward:3000,valuePerPoint:.025,monthlyPointMax:2000,pointsPerCorrect:10,perfectBonus:20,weekBonus:50,monthBonus:150,threshold:1000,gradeMin:5,gradeMax:8,pilotSeats:40};
-const BANK={
-5:[
-["Matematik","Kesirler","3/4 ile eşit olan kesir hangisidir?",["6/8","3/8","4/3","2/4"],0,"Pay ve paydayı 2 ile çarparsak 6/8 olur."],
-["Matematik","Doğal sayılar","15 × 8 kaçtır?",["110","120","130","105"],1,"15 × (4+4) = 60 + 60 = 120."],
-["Türkçe","Sözcük anlamı","‘Hızlı’ sözcüğünün zıt anlamlısı hangisidir?",["Süratli","Çabuk","Yavaş","Kolay"],2,"Hızlı ve yavaş zıt anlamlıdır."],
-["Fen Bilimleri","Madde","Suyun donarak buza dönüşmesi hangi hal değişimidir?",["Buharlaşma","Yoğuşma","Erime","Donma"],3,"Sıvının katıya dönüşmesi donmadır."],
-["Sosyal Bilgiler","Haritalar","Haritadaki renk ve sembollerin anlamlarını gösteren bölüm nedir?",["Lejant","Ölçek","Başlık","Yön oku"],0,"Lejant, harita sembollerinin ve renklerin ne anlama geldiğini açıklar."],
-["Matematik","Ölçme","2 metre kaç santimetredir?",["20","200","2000","2"],1,"1 metre 100 cm, 2 metre 200 cm'dir."],
-["Türkçe","Noktalama","Bir soru cümlesinin sonuna hangi işaret gelir?",["Virgül","Nokta","Soru işareti","İki nokta"],2,"Soru işareti soru cümlesini tamamlar."],
-["Fen Bilimleri","Canlılar","Bitkiler fotosentez için hangi enerjiden yararlanır?",["Ses","Hareket","Isı","Işık"],3,"Bitkiler ışık enerjisini kullanarak besin üretir."],
-["İngilizce","Vocabulary","‘Pencil’ ne demektir?",["Kalem","Masa","Kitap","Kapı"],0,"Pencil, kurşun kalem anlamına gelir."],
-["Matematik","Geometri","Karenin kaç köşesi vardır?",["3","4","5","6"],1,"Karenin dört köşesi vardır."]],
-6:[
-["Matematik","Kesirler","1/3 + 1/6 kaçtır?",["1/9","1/2","2/9","2/6"],1,"1/3 = 2/6, 2/6 + 1/6 = 3/6 = 1/2."],
-["Matematik","Oran","Bir kutuda 6 kırmızı, 9 mavi kalem var. Kırmızının maviye oranı nedir?",["3/2","1/3","2/3","6/15"],2,"6/9 oranı 3 ile sadeleşerek 2/3 olur."],
-["Fen Bilimleri","Kuvvet","Bir cismin üzerine aynı yönde 4 N ve 3 N etkiyor. Bileşke kaç N?",["1","4","12","7"],3,"Aynı yönlü kuvvetlerin büyüklükleri toplanır."],
-["Türkçe","Sözcük türleri","‘Kırmızı elma’ sözünde kırmızı sözcüğü hangi görevde?",["Sıfat","Fiil","Zamir","Bağlaç"],0,"Kırmızı, elmanın niteliğini belirtir."],
-["Sosyal Bilgiler","Yönler","Güneş genel olarak hangi yönden doğar?",["Batı","Doğu","Kuzey","Güney"],1,"Dünya'nın dönmesi nedeniyle Güneş doğudan yükselir."],
-["Matematik","Tam sayılar","−3 + 8 kaçtır?",["−11","−5","5","11"],2,"−3'ten 8 birim sağa gidildiğinde 5'e ulaşılır."],
-["Fen Bilimleri","Vücut","Kanı vücuda pompalayan organ hangisidir?",["Mide","Akciğer","Böbrek","Kalp"],3,"Kalp dolaşım sisteminde kanı pompalar."],
-["İngilizce","Vocabulary","‘Weather’ sözcüğü ne anlama gelir?",["Hava durumu","Sınıf","Kitap","Bahçe"],0,"Weather, hava durumu demektir."],
-["Matematik","Ondalık gösterim","0,25 hangi kesre eşittir?",["1/2","1/4","2/5","3/4"],1,"0,25 = 25/100 = 1/4."],
-["Türkçe","Anlam","‘Özenli’ sözcüğüne en yakın olan hangisidir?",["Savruk","Aceleci","Dikkatli","Sessiz"],2,"Özenli olmak dikkat göstererek iş yapmaktır."]],
-7:[
-["Matematik","Rasyonel sayılar","(−2/3) × (9/4) kaçtır?",["−3/2","3/2","−2/3","−18/7"],0,"−18/12 = −3/2."],
-["Matematik","Yüzdeler","200 TL'nin %15'i kaç TL'dir?",["15","30","35","40"],1,"200 × 15/100 = 30."],
-["Fen Bilimleri","Hücre","Hücrede kalıtsal bilginin büyük kısmını hangi yapı taşır?",["Ribozom","Hücre zarı","Çekirdek","Sitoplazma"],2,"Ökaryot hücrelerde DNA'nın büyük kısmı çekirdektedir."],
-["Türkçe","Fiiller","‘Koştu’ fiili hangi zamanla çekimlenmiştir?",["Şimdiki","Geniş","Gelecek","Görülen geçmiş"],3,"-tu eki görülen geçmiş zamanı belirtir."],
-["Matematik","Denklemler","3x + 5 = 20 ise x kaçtır?",["5","8","15","3"],0,"3x = 15, x = 5."],
-["Fen Bilimleri","Karışımlar","Tuzlu suyu hangi yöntemle tuzuna ayırabiliriz?",["Mıknatıs","Buharlaştırma","Eleme","Süzme"],1,"Suyu buharlaştırınca çözünmüş tuz kalır."],
-["Sosyal Bilgiler","İletişim","Bir tartışmada karşı tarafın görüşünü anlayabilmek için ne yapmalıyız?",["Sözünü kesmek","Ses yükseltmek","Etkin dinlemek","Konuyu değiştirmek"],2,"Etkin dinleme karşılıklı anlayışı artırır."],
-["İngilizce","Grammar","‘She ___ a book every week.’ Boşluğa hangisi gelir?",["readed","reading","read","reads"],3,"Geniş zamanda üçüncü tekil şahısta fiile -s eklenir."],
-["Matematik","Geometri","Bir üçgende iki açı 50° ve 60° ise üçüncü açı?",["70°","80°","90°","60°"],0,"İç açılar toplamı 180°; 180−110 = 70."],
-["Fen Bilimleri","Enerji","Sürtünme nedeniyle mekanik enerjinin bir bölümü genellikle hangi enerjiye dönüşür?",["Işık","Isı","Kimyasal","Nükleer"],1,"Sürtünme yüzeylerin sıcaklığını artırabilir."]],
-8:[
-["Matematik","Üslü ifadeler","2³ × 2⁴ kaçtır?",["32","64","128","256"],2,"Tabanlar aynıysa üsler toplanır: 2⁷ =128."],
-["Matematik","Karekök","√144 kaçtır?",["10","11","14","12"],3,"12 × 12 = 144."],
-["Fen Bilimleri","DNA","DNA'nın yapı birimine ne ad verilir?",["Nükleotit","Protein","Hücre","Doku"],0,"DNA nükleotitlerden oluşur."],
-["Fen Bilimleri","Basınç","Aynı kuvvet daha küçük yüzeye uygulanırsa katı basıncı nasıl değişir?",["Azalır","Artar","Değişmez","Sıfır olur"],1,"Basınç = kuvvet / alan; alan küçülünce basınç artar."],
-["Türkçe","Cümle anlamı","‘Yağmur yağdığı için pikniği erteledik.’ cümlesinde hangi anlam vardır?",["Amaç","Koşul","Neden-sonuç","Karşılaştırma"],2,"Yağmur neden, pikniğin ertelenmesi sonuçtur."],
-["Matematik","Olasılık","Adil altı yüzlü bir zarın çift sayı gelme olasılığı nedir?",["1/6","1/3","2/3","1/2"],3,"2, 4, 6 olmak üzere 3 uygun sonuç / 6 = 1/2."],
-["Fen Bilimleri","Mevsimler","Dünya'da mevsimlerin oluşmasının temel nedeni nedir?",["Eksen eğikliği ve dolanma","Ay'ın hareketi","Dünya'nın şeklinden ibaret","Güneş'in rengi"],0,"Eksen eğikliği ve Güneş çevresinde dolanma ışınların açısını değiştirir."],
-["İngilizce","Vocabulary","‘Environment’ ne demektir?",["Yemek","Çevre","Zaman","Oyuncak"],1,"Environment, çevre anlamına gelir."],
-["Matematik","Denklemler","2(x−3)=10 ise x kaçtır?",["2","5","8","13"],2,"x−3=5, x=8."],
-["Türkçe","Sözcük anlamı","‘Önyargı’ sözcüğünün anlamı hangisidir?",["Ayrıntılı araştırma","Tarafsız açıklama","Sonradan öğrenme","Yeterli bilgi olmadan oluşturulan yargı"],3,"Önyargı, kanıt veya deneyim yeterli olmadan varılan yargıdır."]]};
-function dateKey(d=new Date()){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);}
-function previousDay(k){let d=new Date(k+'T12:00:00Z');d.setUTCDate(d.getUTCDate()-1);return d.toISOString().slice(0,10)}
-function seed(){let day=dateKey(),month=day.slice(0,7);return {grade:6,nickname:'Mandarin',daily:{},history:[],wallet:950,accrued:{[month]:950},streak:0,lastDay:null,practice:0,wrong:[],coupons:[],redeemed:0,events:[],budget:{monthlyReward:2000,rankReward:3000},simBudget:{[month]:0},seedNote:'950 örnek başlangıç puanı'};}
-function gradeQuestions(grade,subject='Tümü',topic='Tümü'){return (BANK[grade]||[]).filter(q=>(subject==='Tümü'||q[0]===subject)&&(topic==='Tümü'||q[1]===topic))}
-function finishDaily(s,grade,answers,day=dateKey()){
- if(s.daily[day])return {ok:false,reason:'Bugünün ödüllü yarışması tamamlandı.'};
- let qs=gradeQuestions(grade);if(qs.length!==10||answers.length!==10||answers.some(a=>!Number.isInteger(a)||a < -1||a>3))return {ok:false,reason:'Cevaplar eksik.'};
- let correct=answers.reduce((n,a,i)=>n+(a===qs[i][4]),0);
- let streak=s.lastDay===previousDay(day)?s.streak+1:1;let raw=correct*10+(correct===10?20:0)+(streak%7===0?50:0)+(streak%30===0?150:0);
- let month=day.slice(0,7),earned=Math.max(0,Math.min(raw,RULES.monthlyPointMax-(s.accrued[month]||0)));
- // Monetary liability is reserved on earning; actual multi-user budget checked server-side before issuance.
- let capPoints=Math.floor((s.budget.monthlyReward-(s.simBudget[month]||0))/RULES.valuePerPoint);earned=Math.max(0,Math.min(earned,capPoints));
- s.simBudget[month]=(s.simBudget[month]||0)+Math.round(earned*RULES.valuePerPoint*100)/100;s.accrued[month]=(s.accrued[month]||0)+earned;
- s.wallet+=earned;s.streak=streak;s.lastDay=day;
- let attempt={day,grade,correct,total:10,earned,raw};s.daily[day]=attempt;s.history.push(attempt);answers.forEach((a,i)=>{if(a!==qs[i][4])s.wrong.push({grade,question:qs[i][2],explanation:qs[i][5]})});
- s.events.unshift(day+' • günlük test: '+correct+'/10; '+earned+' puan');return {ok:true,...attempt}
-}
-function monthScore(s,month=dateKey().slice(0,7)){return s.history.filter(x=>x.day.startsWith(month)).map(x=>x.correct).sort((a,b)=>b-a).slice(0,20).reduce((a,b)=>a+b,0)}
-function claim(s,points,token,day=dateKey()){
- if(!Number.isInteger(points)||points<RULES.threshold||points%1000!==0||s.wallet<points)return {ok:false,reason:'En az 1.000 puan ve yeterli bakiye gerekir.'};
- if(typeof token!=='string'||!/^HH-[A-Z0-9]{12}$/.test(token)||s.coupons.some(c=>c.code===token))return {ok:false,reason:'Kod geçersiz veya kullanılmış.'};
- let v=points*RULES.valuePerPoint;s.wallet-=points;let c={code:token,value:v,left:v,date:day};s.coupons.push(c);s.events.unshift(day+' • '+v+' TL örnek kupon ayrıldı');return {ok:true,coupon:c}
-}
-function redeem(s,token,cents,day=dateKey()){
- let c=s.coupons.find(c=>c.code===token);if(!c)return {ok:false,reason:'Kupon bulunamadı.'};if(!Number.isSafeInteger(cents)||cents<=0||cents>Math.round(c.left*100))return {ok:false,reason:'Tutar geçersiz veya bakiye yetersiz.'};
- c.left=(Math.round(c.left*100)-cents)/100;s.redeemed+=cents/100;s.events.unshift(day+' • '+(cents/100).toFixed(2)+' TL örnek kullanım');return {ok:true,left:c.left}
-}
-function liabilities(s){return s.wallet*RULES.valuePerPoint+s.coupons.reduce((a,b)=>a+b.left,0)}
-</script><script id="ui">
-const K='hayyhayy-bilgi-ligi-demo-v1';let state;try{state=JSON.parse(localStorage.getItem(K))||seed()}catch{state=seed()}
-let page='home',quiz=null,clock=null,msg='';
-function save(){try{localStorage.setItem(K,JSON.stringify(state))}catch{}}
-function money(v){return new Intl.NumberFormat('tr-TR',{style:'currency',currency:'TRY'}).format(v)}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function navigate(p){if(quiz){if(!confirm('Devam eden denemeyi kapatmak istiyor musun? Bu demo yarım testi kaydetmez.'))return;quiz=null;clearInterval(clock)}page=p;msg='';render()}
-const navs=[['home','🏠 Ana sayfa'],['practice','📚 Antrenman'],['wallet','🎁 Cüzdan'],['ranking','🏆 Liderlik'],['progress','📈 Gelişim'],['admin','🛠️ Yönetim demosu']];
-function main(html){document.getElementById('app').innerHTML=html;document.getElementById('nav').innerHTML=navs.map(([k,t])=>'<button class="'+(page===k?'active':'')+'" onclick="navigate(\''+k+'\')">'+t+'</button>').join('')}
-function render(){
- if(quiz){renderQuiz();return}
- const day=dateKey(),month=day.slice(0,7),done=state.daily[day],need=Math.max(0,1000-state.wallet),earned=state.accrued[month]||0;
- if(page==='home')main('<section class="hero"><div><div class="eyebrow">Her gün bir adım</div><h1>Sen derslerine çalış,<br>hediyen bizden!</h1><p>Seferihisar Bilgi Ligi: 10 soru, açıklamalı çözümler ve kendi gelişimini görme fırsatı. HayyHayy’da gerçek hayata bağlanan bir öğrenme deneyimi.</p><button id="daily" onclick="start(\'daily\')" '+(done?'disabled':'')+'>'+(done?'✓ Bugünkü yarışma tamamlandı':'Bugünün 10 sorusuna başla')+'</button></div><div class="trophy">🏆</div></section><section class="section row spread"><div><h2>Merhaba '+esc(state.nickname)+'!</h2><small>Örnek öğrenci profili • gerçek kimlik bilgisi yok</small></div><div class="row"><label for="grade">Sınıf</label><select id="grade" style="width:auto" onchange="setGrade(this.value)" '+(done?'disabled':'')+'>'+[5,6,7,8].map(g=>'<option value="'+g+'" '+(g===state.grade?'selected':'')+'>'+g+'. sınıf</option>').join('')+'</select></div></section><section class="grid"><div class="card"><div class="eyebrow">HayyPuan</div><div class="metric">'+state.wallet+'</div><small>'+money(state.wallet*.025)+' örnek karşılığı</small><div class="bar"><i style="width:'+Math.min(100,state.wallet/10)+'%"></i></div><small>'+(need?need+' puan sonra ilk hediye':'İlk hediye eşiği tamam!')+'</small></div><div class="card"><div class="eyebrow">Günlük seri</div><div class="metric">'+state.streak+' 🔥</div><small>7 gün devam edene 50 puan</small></div><div class="card"><div class="eyebrow">Liderlik puanı</div><div class="metric">'+monthScore(state)+'</div><small>Ayın en iyi 20 gününün doğruları</small></div></section><section class="section grid"><div class="card"><div class="big">🎯</div><h3>Bilgi</h3><p>Her doğru 10 HayyPuan. Tam doğruya +20.</p></div><div class="card"><div class="big">🌱</div><h3>Gelişim</h3><p>Yanlışlarına dön, bir sonraki gün daha iyi ol.</p><button class="plain" onclick="navigate(\'progress\')">Gelişimimi gör →</button></div><div class="card"><div class="big">📚</div><h3>Sınırsız antrenman</h3><p>Dersini seç; hemen açıklamalı sorular çöz.</p><button class="plain" onclick="navigate(\'practice\')">Antrenmana başla →</button></div></section><p class="muted help">Örnek pilot: aylık en çok 2.000 HayyPuan / 50 TL bir öğrenci için. Sıralama ve çalışma puanı devam eder. Bu sınırlar canlıya geçmeden henüz kesinleşmemiştir.</p>');
- else if(page==='practice'){
- let subjects=[...new Set(BANK[state.grade].map(q=>q[0]))];main('<section class="card"><div class="eyebrow">Her zaman açık</div><h2>Ücretsiz antrenman</h2><p>'+state.grade+'. sınıf için dersini seç. Puan veya ödül harcamadan, istediğin kadar çalış.</p><label class="field">Ders<select id="subject" onchange="topics()"><option>Tümü</option>'+subjects.map(a=>'<option>'+esc(a)+'</option>').join('')+'</select></label><label class="field">Konu<select id="topic"><option>Tümü</option></select></label><button class="primary" onclick="start(\'practice\')">Antrenmanı başlat</button><p class="muted" style="margin-top:14px">40 örnek soru; resmi müfredat eşlemesi ve eğitimci kontrolü canlıdan önce yapılacak.</p></section>');
- }
- else if(page==='wallet')main('<section class="grid"><div class="card"><div class="eyebrow">Kullanılabilir</div><div class="metric">'+state.wallet+'</div><p>HayyPuan</p><small>Aylık kazanılan: '+earned+' / 2.000</small><div class="bar"><i style="width:'+Math.min(100,earned/20)+'%"></i></div></div><div class="card"><div class="eyebrow">Hediye karşılığı</div><div class="metric">'+money(state.wallet*.025)+'</div><small>1.000 puan = 25 TL örnek hediye</small></div><div class="card"><div class="eyebrow">Örnek kupon bakiyesi</div><div class="metric">'+money(state.coupons.reduce((a,b)=>a+b.left,0))+'</div><small>Kupon kalan bakiyesi korunur.</small></div></section><section class="section card"><h2>Hediye çekim</h2><p class="muted">Örnek kupon; gerçek mağaza kullanımına açık değil. Canlı sürümde güvenli QR ile kasada doğrulanacak.</p><button class="primary" id="claim" onclick="claimDemo()" '+(state.wallet<1000?'disabled':'')+'>1.000 puan ile 25 TL örnek çek oluştur</button><p id="walletmsg" class="help">'+esc(msg)+'</p><div class="section">'+(state.coupons.length?state.coupons.map(c=>'<div class="card"><div class="row spread"><strong>'+money(c.left)+' kalan / '+money(c.value)+'</strong><span class="pill">'+(c.left?'Kullanılabilir':'Tam kullanıldı')+'</span></div><div class="code">'+esc(c.code)+'</div><small>Demo doğrulama kodu • QR henüz bağlı değil</small></div>').join(''):'<div class="empty">Henüz kupon yok.</div>')+'</div></section>');
- else if(page==='ranking')main('<section class="card"><div class="eyebrow">Aylık sıralama</div><h2>'+state.grade+'. sınıf Bilgi Ligi</h2><p>Ayın en iyi 20 günlük doğru sayısı sıralamaya katılır. Takma adlar dışında kişisel bilgi gösterilmez.</p><p class="tag">Sıralama örnek kayıtlarla gösteriliyor</p><div class="tablewrap"><table><thead><tr><th>Sıra</th><th>Takma ad</th><th>Puan</th></tr></thead><tbody>'+[['Kumru',78],['Zeytin',65],['Salyangoz',46],[state.nickname,monthScore(state)]].sort((a,b)=>b[1]-a[1]).map((r,i)=>'<tr><td>'+ (i+1)+'</td><td>'+esc(r[0])+'</td><td>'+r[1]+'</td></tr>').join('')+'</tbody></table></div><p class="muted help">Örnek derece listesi. Canlıda eşitlik ve ödül koşulları önceden ilan edilecek; gelişim ve düzenli katılım da ayrıca ödüllendirilecek.</p></section>');
- else if(page==='progress')main('<section class="grid"><div class="card"><div class="eyebrow">Tamamlanan yarışma</div><div class="metric">'+state.history.length+'</div></div><div class="card"><div class="eyebrow">Antrenman</div><div class="metric">'+state.practice+'</div></div><div class="card"><div class="eyebrow">Tekrar edilecek soru</div><div class="metric">'+state.wrong.length+'</div></div></section><section class="section card"><h2>Yanlışlarımdan öğreniyorum</h2>'+(state.wrong.length?state.wrong.slice(-20).reverse().map(x=>'<div class="feedback"><strong>'+esc(x.question)+'</strong><p>'+esc(x.explanation)+'</p></div>').join(''):'<div class="empty">İlk yarışma veya antrenman sonrası yanlış yanıtların burada görünecek.</div>')+'</section>');
- else if(page==='admin')main('<section class="card"><div class="eyebrow">Yönetici • simülasyon</div><h2>Pilot bütçe ve kasa</h2><p class="warn">Gerçek yönetici yetkisi yok. Burada yalnızca bu cihazdaki sahte öğrenci ve kupon sınanır.</p></section><section class="section grid"><div class="card"><div class="eyebrow">Aylık ödül bütçesi</div><div class="metric">'+money(state.budget.monthlyReward+state.budget.rankReward)+'</div><small>Derece '+money(state.budget.rankReward)+' • HayyPuan '+money(state.budget.monthlyReward)+'</small></div><div class="card"><div class="eyebrow">Devreden yükümlülük</div><div class="metric">'+money(liabilities(state))+'</div><small>Harcanmamış puan + kupon bakiyesi</small></div><div class="card"><div class="eyebrow">Örnek kullanılmış</div><div class="metric">'+money(state.redeemed)+'</div><small>Kasa işlemi simülasyonu</small></div></section><section class="split"><div class="card"><h3>Kupon doğrula ve kullan</h3><label class="field">Örnek kupon kodu<input id="code" placeholder="HH-..." autocomplete="off"></label><label class="field">Kullanım tutarı (TL)<input id="amount" type="number" min=".01" step=".01" value="10"></label><button class="secondary" onclick="lookup()">Bakiye doğrula</button> <button class="primary" onclick="cashier()">Tutarı düş</button><div id="cashresult" class="feedback hide"></div><p class="muted help" style="margin-top:12px">Tekrar aynı işlemde bakiye yetmiyorsa sistem reddeder. Gerçek eşzamanlı kasa koruması için sunucu işlemi gerekir.</p></div><div class="card"><h3>Bütçe önerisi</h3><p>40 öğrencilik pilot × 50 TL = '+money(2000)+' azami yeni HayyPuan tahakkuku/ay. Biriken bakiyeler ayrı izlenmeli.</p><label class="field">HayyPuan aylık bütçesi (TL)<input id="pointbudget" type="number" min="0" step="50" value="'+state.budget.monthlyReward+'"></label><label class="field">Derece bütçesi (TL)<input id="rankbudget" type="number" min="0" step="50" value="'+state.budget.rankReward+'"></label><button class="secondary" onclick="setBudget()">Demo bütçesini kaydet</button><p class="help" id="budgetmsg">'+esc(msg)+'</p></div></section><section class="section card"><h3>İşlem günlüğü</h3>'+(state.events.length?'<ul>'+state.events.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'Henüz örnek işlem yok.')+'<button class="plain" onclick="resetDemo()">Demoyu sıfırla (yalnızca bu tarayıcı)</button></section>');
-}
-function setGrade(v){let n=Number(v);if(BANK[n]&&!state.daily[dateKey()]){state.grade=n;save();render()}}
-function topics(){let subject=document.getElementById('subject').value,opts=[...new Set(gradeQuestions(state.grade,subject).map(q=>q[1]))];document.getElementById('topic').innerHTML='<option>Tümü</option>'+opts.map(t=>'<option>'+esc(t)+'</option>').join('')}
-function start(mode){let d=dateKey();if(mode==='daily'&&state.daily[d])return;let subject=mode==='practice'?document.getElementById('subject').value:'Tümü',topic=mode==='practice'?document.getElementById('topic').value:'Tümü';let qs=gradeQuestions(state.grade,subject,topic);if(!qs.length)return;quiz={mode,questions:qs,answers:[],i:0,selected:null,locked:false,seconds:30,grade:state.grade,day:d};renderQuiz();timer()}
-function timer(){clearInterval(clock);if(!quiz||quiz.mode!=='daily')return;clock=setInterval(()=>{if(!quiz||quiz.locked){clearInterval(clock);return}quiz.seconds--;let t=document.getElementById('time');if(t)t.textContent=quiz.seconds+' sn';if(quiz.seconds<=0)answer(-1)},1000)}
-function renderQuiz(){let q=quiz.questions[quiz.i],answerSel=quiz.selected,show=quiz.locked;main('<div class="quizwrap"><section class="card"><div class="row spread"><div class="pill">'+(quiz.mode==='daily'?'Günlük ödüllü demo':'Sınırsız antrenman')+'</div><strong id="time">'+(quiz.mode==='daily'?quiz.seconds+' sn':'Süresiz')+'</strong></div><div class="bar"><i style="width:'+((quiz.i+1)/quiz.questions.length*100)+'%"></i></div><div class="eyebrow">'+esc(q[0])+' • '+esc(q[1])+' • '+(quiz.i+1)+'/'+quiz.questions.length+'</div><h2>'+esc(q[2])+'</h2>'+q[3].map((a,i)=>'<button class="option '+(show?(i===q[4]?'correct':i===answerSel?'wrong':''):'')+'" onclick="answer('+i+')" '+(show?'disabled':'')+'>'+String.fromCharCode(65+i)+') '+esc(a)+'</button>').join('')+(show?'<div class="feedback"><strong>'+(answerSel===q[4]?'Doğru!':answerSel===-1?'Süre doldu. Doğru yanıt: '+esc(q[3][q[4]]):'Doğru yanıt: '+esc(q[3][q[4]]))+'</strong><p>'+esc(q[5])+'</p></div><button class="primary" onclick="next()">'+(quiz.i===quiz.questions.length-1?'Sonucu gör':'Sonraki soru →')+'</button>':'<p class="muted">Bir seçenek işaretle.</p>')+'</section></div>')}
-function answer(index){if(!quiz||quiz.locked)return;quiz.selected=index;quiz.answers.push(index);quiz.locked=true;clearInterval(clock);renderQuiz()}
-function next(){if(!quiz||!quiz.locked)return;if(quiz.i+1<quiz.questions.length){quiz.i++;quiz.selected=null;quiz.locked=false;quiz.seconds=30;renderQuiz();timer();return}
- let q=quiz;quiz=null;clearInterval(clock);let correct=q.answers.reduce((n,a,i)=>n+(a===q.questions[i][4]),0);let r;
- if(q.mode==='daily')r=finishDaily(state,q.grade,q.answers,q.day);else{state.practice++;q.answers.forEach((a,i)=>{if(a!==q.questions[i][4])state.wrong.push({grade:q.grade,question:q.questions[i][2],explanation:q.questions[i][5]})});r={ok:true,earned:0}}
- save();main('<section class="card result"><div class="big">'+(correct===q.questions.length?'🏆':'🌟')+'</div><h1>'+correct+' / '+q.questions.length+'</h1><h2>Tebrikler, bugün öğrendin!</h2><p>'+(r.ok?(q.mode==='daily'?r.earned+' örnek HayyPuan kazandın.':'Antrenman tamamlandı.'):esc(r.reason))+'</p><button class="primary" onclick="navigate(\'home\')">Ana sayfaya dön</button></section>')}
-function claimDemo(){let bytes=new Uint8Array(6);crypto.getRandomValues(bytes);let token='HH-'+Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('').toUpperCase();let r=claim(state,1000,token);msg=r.ok?'Örnek kupon oluşturuldu. Yönetim demosunda kodu sınayabilirsin.':r.reason;save();render()}
-function lookup(){let c=state.coupons.find(x=>x.code===document.getElementById('code').value.trim().toUpperCase());let d=document.getElementById('cashresult');d.classList.remove('hide');d.textContent=c?'Kalan örnek bakiye: '+money(c.left):'Kupon bulunamadı.'}
-function cashier(){let t=document.getElementById('code').value.trim().toUpperCase(),v=document.getElementById('amount').value;let cents=/^\d+(\.\d{1,2})?$/.test(v)?Math.round(Number(v)*100):NaN;let r=redeem(state,t,cents);save();render();document.getElementById('code').value=t;let d=document.getElementById('cashresult');d.classList.remove('hide');d.textContent=r.ok?'Örnek kullanım başarılı. Kalan: '+money(r.left):r.reason}
-function setBudget(){let p=Number(document.getElementById('pointbudget').value),r=Number(document.getElementById('rankbudget').value);if(!Number.isInteger(p)||!Number.isInteger(r)||p<0||r<0||p<(state.simBudget[dateKey().slice(0,7)]||0)){msg='Geçerli ve tahakkuktan düşük olmayan bütçe gerekli.';render();return}state.budget={monthlyReward:p,rankReward:r};msg='Sadece demo bütçe güncellendi.';save();render()}
-function resetDemo(){if(confirm('Bu tarayıcıdaki tüm örnek kayıtlar sıfırlansın mı?')){state=seed();save();msg='';render()}}
-render();
-</script></body></html>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HayyHayy Bilgi Ligi</title>
+    <link rel="stylesheet" href="style.css?v=20260325b">
+</head>
+<body>
+<div style="padding:9px;text-align:center;background:#fff3cd;color:#563d00;font-weight:bold">DENEME KOPYASI · Gerçek öğrenci kaydı, para veya ödül yok.</div>
+    <div class="app-container">
+        <div class="top-strip">
+            <a href="./index.html" target="_blank" rel="noopener noreferrer">HayyHayy Bilgi Ligi</a>
+            <span>Seferihisar · 10 soru · 1 günlük hak · sadece deneme</span>
+        </div>
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>HAYYHAYY</h1>
+                <p>Bilgi Ligi</p>
+            </div>
+            <div class="user-section">
+                <span id="userName" role="button" tabindex="0" aria-label="Misafir deneme sayfasını aç">Misafir</span>
+                <button id="loginBtn" class="btn-login">Giriş Yap</button>
+            </div>
+        </header>
+
+        <!-- Main Navigation -->
+        <nav class="main-nav">
+            <button class="nav-btn active" data-page="dashboard">Ana Sayfa</button>
+            <button class="nav-btn" data-page="exams">Bilgi Ligi</button>
+            <button class="nav-btn" data-page="leaderboard">Puan Tablosu</button>
+            <button class="nav-btn" data-page="rewards">Ödül Talebim</button>
+            <button class="nav-btn" data-page="my-rewards">Daha Fazla</button>
+        </nav>
+
+        <!-- Content Area -->
+        <main class="content">
+            <!-- Dashboard Page -->
+            <section id="dashboard" class="page active">
+                <div class="intro-banner card arkeoloji-hero">
+                    <div>
+                        <p class="eyebrow">HayyHayy Bilgi Ligi</p>
+                        <h2>Her gün öğren, HayyPuan biriktir</h2>
+                        <p class="intro-copy">Her gün 10 soru, doğru cevap başına 10 puan. Yanlışlar turu bitirmez; açıklamaları öğren. Bu pilotta puan ve kuponlar örnektir.</p>
+                    </div>
+                    <div class="intro-actions">
+                        <a class="btn-outline-link" href="./index.html" target="_blank" rel="noopener noreferrer">Ana Sayfa</a>
+                        <button class="btn-primary" onclick="goToPage('exams')">Sorulari Cevapla</button>
+                    </div>
+                </div>
+
+                <div class="card" style="margin-bottom:1rem"><h3>Seferihisar pilotu</h3><p>5–8. sınıflar için 40 örnek soru. Bu bir test kopyasıdır; gerçek kayıt ve ödül işlemi yapılmaz.</p></div>
+
+                <div class="dashboard-grid" style="margin-top: 0;">
+                    <div class="card">
+                        <h3>Kurallar</h3>
+                        <p>Her oyun 10 sorudur.</p>
+                        <p>Her doğru 10 puan; 10 doğruya 20 ek puan.</p>
+                        <p>Yanlış cevap sonrası diğer sorulara devam edilir.</p>
+                        <p>Günde bir ödüllü tur, sınırsız pratik.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Puan Sıralaması</h3>
+                        <p>Puanlar aylık olarak sıralanır.</p>
+                        <p>Lider tahtası maskeli kimlik ile herkese açıktır.</p>
+                        <p>Üyeler kendi puan/durum panelini dashboard'da görür.</p>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="card">
+                        <h2>Aylık Puanım</h2>
+                        <div class="big-number" id="monthPoints">0</div>
+                        <p class="subtitle">Devreden örnek HayyPuan bakiyesi</p>
+                    </div>
+
+                    <div class="card">
+                        <h2>Ödül Değeri</h2>
+                        <div class="big-number" id="rewardValue" style="color: #27ae60;">₺0.00</div>
+                        <p class="subtitle">1.000 HayyPuan = 25 TL (örnek)</p>
+                    </div>
+
+                    <div class="card">
+                        <h2>Bugün Kalan Hak</h2>
+                        <div class="big-number" id="dailyQuotaRemaining">1</div>
+                        <p class="subtitle">Günde bir ödüllü tur</p>
+                    </div>
+                </div>
+
+                <div class="quick-access"><a class="btn-outline-link" href="admin.html">Örnek yönetim paneli</a>
+                    <h3>Hızlı Erişim</h3>
+                    <button class="btn-primary" onclick="goToPage('exams')">Soruları Cevapla</button>
+                    <button class="btn-secondary" onclick="goToPage('rewards')">Ödül Talep Et</button>
+                    <p class="subtitle">Ödül talebi açmak için en az 25 TL birikmiş değer gerekir.</p>
+                </div>
+            </section>
+
+            <!-- Exams Page -->
+            <section id="exams" class="page">
+                <h2>Bilgi Ligi</h2>
+                <p class="section-lead">Sınıfını seç. Günde bir ödüllü örnek tur ve sınırsız pratik.</p>
+                <div class="exams-top-cta">
+                    <button id="examQuickStartBtn" class="btn-primary" type="button">Sorulari Cevapla</button>
+                </div>
+                <div class="exams-grid" id="examsGrid">
+                    <!-- Dinamik olarak doldurulacak -->
+                </div>
+            </section>
+
+            <!-- Leaderboard Page -->
+            <section id="leaderboard" class="page">
+                <h2>Aylık Puan Tablosu</h2>
+                <p class="section-lead">Bu ay puan toplayan kullanıcıların maskelenmiş kimlikleri ve ödül karşılıkları.</p>
+                <table class="leaderboard-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Ad</th>
+                            <th>Puan</th>
+                            <th>Ödül (₺)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaderboardBody">
+                        <!-- Dinamik olarak doldurulacak -->
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Rewards Page -->
+            <section id="rewards" class="page">
+                <h2>Ödül Talebinde Bulun</h2>
+                
+                <div class="reward-info card">
+                    <p>Mevcut Puan: <strong id="currentPoints">0</strong></p>
+                    <p>Kullanılabilir Ödül: <strong id="availableReward" style="color: #27ae60;">₺0.00</strong></p>
+                    <p>Talep Açma Eşiği: <strong>₺25.00</strong></p>
+                </div>
+
+                <form id="rewardRequestForm" class="reward-form">
+                    <div class="form-group">
+                        <label>Ödül Türü</label>
+                        <select id="rewardType" required>
+                            <option value="">-- Seçin --</option>
+                            <option value="gift-card">HayyHayy örnek kuponu</option>
+                            
+                            
+                            
+                            
+                        </select>
+                    </div>
+
+                    <!-- Dinamik Form Alanları -->
+                    <div id="dynamicFields"></div>
+
+                    <div class="form-group">
+                        <label>Talebin Detaylari</label>
+                        <textarea id="rewardDetails" maxlength="120" rows="4" placeholder="Orn: 25 TL degerinde dijital hediye karti talep ediyorum. Kişisel veri yazmayın." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Talebi Gonder</button>
+                </form>
+
+                <div id="rewardHistory" class="reward-history">
+                    <h3>Odul Talepleri</h3>
+                    <div id="historyList"></div>
+                </div>
+            </section>
+
+            <!-- More Page -->
+            <section id="my-rewards" class="page">
+                <h2>Ayarlar ve Daha Fazla</h2>
+                <div class="settings-grid">
+                    <div class="card">
+                        <h3>Profil Bilgilerim</h3>
+                        <p>Ad: <span id="profileName">-</span></p>
+                        <p>Email: <span id="profileEmail">-</span></p>
+                        <p>Gerçek kişisel veri toplanmaz.</p>
+                        
+                    </div>
+
+                    <div class="card">
+                        <h3>Ayarlar</h3>
+                        <label>
+                            <input type="checkbox" id="notificationToggle" checked>
+                            Bildirimler
+                        </label>
+                        <p style="margin-top: 0.8rem; font-size: 0.92rem; color: #5a4230;">Puan tablosu varsayilan olarak maskelenmis kimlikle yayinlanir. Ek bir telefon veya acik profil verisi tutulmaz.</p>
+                        <p style="margin-top: 0.8rem;"><a href="./kvkk-aydinlatma.html">KVKK Aydinlatma Metni</a> | <a href="./gizlilik-ve-kullanim-kosullari.html">Gizlilik ve Kullanim Kosullari</a></p>
+                    </div>
+
+                    <div class="card">
+                        <h3>HayyHayy</h3>
+                        <p>Her sorunun açıklamasını sonuç ekranında görebilirsin.</p>
+                        <p>Puanlar sonraki aya devreder.</p>
+                        <p>Yeni quizler eklendikçe burada görünür.</p>
+                    </div>
+                </div>
+
+                <button class="btn-danger" onclick="logout()">Çıkış Yap</button>
+            </section>
+        </main>
+
+        <nav class="mobile-bottom-nav" aria-label="Mobil gezinme">
+            <button class="nav-btn active" data-page="dashboard" type="button">Ana Sayfa</button>
+            <button class="nav-btn" data-page="exams" type="button">Quiz</button>
+            <button class="nav-btn" data-page="leaderboard" type="button">Puan</button>
+            <button class="nav-btn" data-page="rewards" type="button">Ödül</button>
+            <button class="nav-btn" data-page="my-rewards" type="button">Daha Fazla</button>
+        </nav>
+    </div>
+
+    <!-- Modal: Login -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('loginModal')">&times;</span>
+            <h2 id="authTitle">Giriş Yap</h2>
+            <p id="authHint">Gerçek e-posta ve parola gerekmez.</p>
+            <div class="guest-login-box">
+                <p>Misafir olarak deneyebilirsiniz.</p>
+                <a href="./index.html">Misafir girişi için buraya tıkla</a>
+            </div>
+            <button type="button" class="btn-primary" onclick="authManager.demoLogin()">Örnek öğrenci olarak gir</button>
+        </div>
+    </div>
+
+    <!-- Modal: Consent Required (post-login KVKK) -->
+    <div id="consentRequiredModal" class="modal">
+        <div class="modal-content">
+            <h2>Üyelik Onayı Gerekiyor</h2>
+            <p>Hesabınızı sisteme kaydetmek için aşağıdaki metinleri onaylamanız gerekmektedir.</p>
+            <div style="text-align:left; margin: 1rem 0; font-size:0.92rem; color:#5a4230;">
+                <label style="display:flex; gap:0.6rem; align-items:flex-start; margin-bottom:0.75rem;">
+                    <input type="checkbox" id="consentKvkk">
+                    <span><a href="./kvkk-aydinlatma.html" target="_blank" rel="noopener">KVKK Aydınlatma Metni</a>'ni okudum ve kişisel verilerimin belirtilen kapsamda işleneceğini anladım.</span>
+                </label>
+                <label style="display:flex; gap:0.6rem; align-items:flex-start;">
+                    <input type="checkbox" id="consentTerms">
+                    <span><a href="./gizlilik-ve-kullanim-kosullari.html" target="_blank" rel="noopener">Gizlilik Politikası ve Kullanım Koşulları</a>'nı kabul ediyorum.</span>
+                </label>
+            </div>
+            <button id="consentConfirmBtn" class="btn-primary" style="width:100%; margin-bottom:0.5rem;">Onayla ve Devam Et</button>
+            <button id="consentDeclineBtn" class="btn-secondary" style="width:100%;">Vazgeç ve Çıkış Yap</button>
+        </div>
+    </div>
+
+    <!-- Modal: Exam -->
+    <div id="examModal" class="modal">
+        <div class="modal-content large">
+            <span class="close" onclick="closeModal('examModal')">&times;</span>
+            <div id="examContainer">
+                <!-- Sınav dinamik olarak kullanılacak -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="config.js"></script>
+    <script src="demo-core.js"></script>
+    <script src="question-banks.js"></script>
+    <script src="demo-adapter.js"></script>
+    <script src="quiz.js?v=20260324a"></script>
+    <script src="leaderboard.js?v=20260324a"></script>
+    <script src="rewards.js?v=20260324a"></script>
+    <script src="main.js?v=20260324a"></script>
+</body>
+</html>

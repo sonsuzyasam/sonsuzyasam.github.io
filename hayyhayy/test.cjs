@@ -1,5 +1,5 @@
 const fs=require('fs');const vm=require('vm');const assert=require('node:assert/strict');
-const h=fs.readFileSync('hayyhayy/index.html','utf8');const logic=h.match(/<script id="logic">([\s\S]*?)<\/script>/)[1];const ctx=vm.createContext({console});vm.runInContext(logic+';globalThis.exports={RULES,BANK,seed,finishDaily,claim,redeem,monthScore,liabilities,dateKey,previousDay,gradeQuestions}',ctx);
+const logic=fs.readFileSync('hayyhayy/demo-core.js','utf8');const ctx=vm.createContext({console});vm.runInContext(logic+';globalThis.exports={RULES,BANK,seed,finishDaily,claim,redeem,monthScore,liabilities,dateKey,previousDay,gradeQuestions}',ctx);
 const {BANK,seed,finishDaily,claim,redeem,monthScore,liabilities,gradeQuestions}=ctx.exports;
 for(let g of [5,6,7,8]){assert.equal(BANK[g].length,10);for(const q of BANK[g]){assert.equal(q[3].length,4);assert.ok(q[3][q[4]]&&q[5])}}
 let s=seed();let correct=BANK[6].map(x=>x[4]);let d='2026-12-27';
